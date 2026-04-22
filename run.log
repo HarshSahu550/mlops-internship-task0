@@ -1,0 +1,9 @@
+2026-04-22 10:33:48,518 - mlops_task - INFO - Job started
+2026-04-22 10:33:48,520 - mlops_task - INFO - Config loaded: seed=42, window=5, version=v1
+2026-04-22 10:33:48,521 - mlops_task - INFO - Random seed set: 42
+2026-04-22 10:33:48,549 - mlops_task - INFO - Data loaded: 10000 rows, columns: ['timestamp', 'open', 'high', 'low', 'close', 'volume_btc', 'volume_usd']
+2026-04-22 10:33:48,549 - mlops_task - INFO - Computing rolling mean with window=5 (first 4 rows excluded from signal)
+2026-04-22 10:33:48,558 - mlops_task - INFO - Rolling mean complete
+2026-04-22 10:33:48,560 - mlops_task - INFO - Signal generation complete: 9996 rows used (4 excluded as warm-up)
+2026-04-22 10:33:48,561 - mlops_task - INFO - Metrics: rows_processed=9996, signal_rate=0.4991, latency=42ms
+2026-04-22 10:33:48,562 - mlops_task - INFO - Job completed successfully
